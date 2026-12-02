@@ -1,0 +1,13 @@
+name: ci
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  kraken:
+    uses: jgbry/kraken/.github/workflows/kraken.yml@duel-validation
+    secrets:
+      KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}

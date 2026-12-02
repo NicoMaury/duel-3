@@ -1,0 +1,3 @@
+schedule: "0 6 * * *"
+env:
+  BATCH_SIZE: 500
